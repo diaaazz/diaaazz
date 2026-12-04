@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/david-diaz-herrero-ab688033a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAwSDVjLTIuNzYxIDAtNSAyLjIzOS01IDV2MTRjMCAyLjc2MSAyLjIzOSA1IDUgNWgxNGMyLjc2MiAwIDUtMi4yMzkgNS01VjVjMC0yLjc2MS0yLjIzOC01LTUtNXpNOCAxOUg1VjhoM3YxMXpNNi41IDYuNzMyYy0uOTY2IDAtMS43NS0uNzktMS43NS0xLjc2NHMuNzg0LTEuNzY0IDEuNzUtMS43NjQgMS43NS43OSAxLjc1IDEuNzY0LS43ODMgMS43NjQtMS43NSAxLjc2NHpNMjAgMTloLTN2LTUuNjA0YzAtMy4zNjgtNC0zLjExMy00IDBWMTloLTNWOGgzdjEuNzY1YzEuMzk2LTIuNTg2IDctMi43NzcgNyAyLjQ3NlYxOXoiLz48L3N2Zz4=" alt="LinkedIn"></a>
   <a href="https://diaaz.es"><img src="https://img.shields.io/badge/diaaz.es-1F6FEB?style=for-the-badge" alt="Web"></a>
 </p>
+
 ## About me
 
 I'm a **Cross-Platform Application Development (DAM)** student based in **Málaga, Spain**.
